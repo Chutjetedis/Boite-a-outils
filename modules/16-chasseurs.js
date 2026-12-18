@@ -103,29 +103,14 @@ lancer('CHASSEURS', function () {
         (clic sur une ligne = bascule avec/sans bonus : AB / HB)
     - Temps HOF et temps relatif
     Les niveaux (bouclier, armes, ponte) sont lus sur laboratoire.php et construction.php (cache 10 min). */
-    var COUT_UNITE  = [16, 20, 26, 30, 36, 70, 100, 30, 34, 44, 100, 150, 80, 90];       // JSN ... TE
-    var VIE_UNITE   = [8, 10, 13, 16, 20, 30, 40, 10, 12, 27, 35, 50, 50, 55];
-    var ATT_UNITE   = [3, 5, 7, 10, 15, 1, 1, 30, 35, 24, 55, 80, 50, 55];
-    var DEF_UNITE   = [2, 4, 6, 9, 14, 25, 35, 15, 18, 23, 1, 1, 50, 55];
-    var TEMPS_UNITE = [300, 450, 570, 740, 1000, 1410, 1410, 1440, 1520, 1450, 1860, 1860, 2740, 2740];
+    var COUT_UNITE = ReferentielUnites.stats.COUT.slice();       // JSN ... TE
+    var VIE_UNITE = ReferentielUnites.stats.VIE.slice();
+    var ATT_UNITE = ReferentielUnites.stats.ATT.slice();
+    var DEF_UNITE = ReferentielUnites.stats.DEF.slice();
+    var TEMPS_UNITE = ReferentielUnites.temps.slice();
     var NOMS_METHODE = ["Standard", "Optimisée", "Uniforme", "Dégressive"];
-    var ORDRE_POST = [1, 2, 3, 4, 5, 6, 14, 7, 8, 9, 10, 13, 11, 12];   // rang interne de l'unite -> champ uniteN du formulaire
-    var NOMS_UNITE = [
-        "Jeune Soldate Naine",    // 0
-        "Soldate Naine",          // 1
-        "Naine d’Élite",          // 2
-        "Jeune Soldate",          // 3
-        "Soldate",                // 4
-        "Concierge",              // 5
-        "Concierge d’Élite",      // 6
-        "Artilleuse",             // 7
-        "Artilleuse d’Élite",     // 8
-        "Soldate d’Élite",        // 9
-        "Tank",                   // 10
-        "Tank d’Élite",           // 11
-        "Tueuse",                 // 12
-        "Tueuse d’Élite"          // 13
-    ];
+    var ORDRE_POST = ReferentielUnites.idsJeu.slice();   // rang interne de l'unite -> champ uniteN du formulaire
+    var NOMS_UNITE = ReferentielUnites.noms.slice();
     var MOIS_FR = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
     var IMG_VIE    = "<img src='images/icone/icone_coeur.gif' height='18' width='18' style='vertical-align:middle'>";
     var IMG_POMME  = "<img src='images/icone/icone_pomme.gif' alt='Nourriture' title='Consommation Journalière' height='18' style='vertical-align:middle'>";

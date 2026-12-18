@@ -9,18 +9,13 @@ lancer('EXPORT-ARMEE', function () {
 
     const DECALAGE_BOUTON = -8;
     const NB_LIEUX = 3;
-    const NOMS_UNITES = [
-      'Jeune Soldate Naine', 'Soldate Naine', 'Naine d’Élite',
-      'Jeune Soldate', 'Soldate', 'Concierge', 'Concierge d’Élite',
-      'Artilleuse', 'Artilleuse d’Élite', 'Soldate d’Élite',
-      'Tank', 'Tank d’Élite', 'Tueuse', 'Tueuse d’Élite'
-    ];
+    const NOMS_UNITES = ReferentielUnites.noms.slice();
 
     const UNITES = {
-      VIE:   [8, 10, 13, 16, 20, 30, 40, 10, 12, 27, 35, 50, 50, 55],
-      ATT:   [3, 5, 7, 10, 15, 1, 1, 30, 35, 24, 55, 80, 50, 55],
-      DEF:   [2, 4, 6, 9, 14, 25, 35, 15, 18, 23, 1, 1, 50, 55],
-      COUT:  [16, 20, 26, 30, 36, 70, 100, 30, 34, 44, 100, 150, 80, 90]
+      VIE:  ReferentielUnites.stats.VIE.slice(),
+      ATT:  ReferentielUnites.stats.ATT.slice(),
+      DEF:  ReferentielUnites.stats.DEF.slice(),
+      COUT: ReferentielUnites.stats.COUT.slice()
     };
 
     const STATS_DOM = {

@@ -87,10 +87,10 @@ class Commun {
         return { ms, texte: `${String(jour).padStart(2, '0')}/${String(mois).padStart(2, '0')}/${annee} ${String(heure).padStart(2, '0')}:${String(minute).padStart(2, '0')}` };
     }
     static UNITES = Object.freeze({
-        VIE: Object.freeze([8, 10, 13, 16, 20, 30, 40, 10, 12, 27, 35, 50, 50, 55]),
-        ATT: Object.freeze([3, 5, 7, 10, 15, 1, 1, 30, 35, 24, 55, 80, 50, 55]),
-        DEF: Object.freeze([2, 4, 6, 9, 14, 25, 35, 15, 18, 23, 1, 1, 50, 55]),
-        COUT: Object.freeze([16, 20, 26, 30, 36, 70, 100, 30, 34, 44, 100, 150, 80, 90])
+        VIE: Object.freeze(ReferentielUnites.stats.VIE.slice()),
+        ATT: Object.freeze(ReferentielUnites.stats.ATT.slice()),
+        DEF: Object.freeze(ReferentielUnites.stats.DEF.slice()),
+        COUT: Object.freeze(ReferentielUnites.stats.COUT.slice())
     });
     static nombre(texte) { return parseInt(String(texte ?? '').replace(/\D/g, ''), 10) || 0; }
     static pseudo = '';

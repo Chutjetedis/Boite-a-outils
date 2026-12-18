@@ -21,7 +21,7 @@ lancer('REPLACER-ARMEE', function () {
   let ANTISONDE_TERRAIN = lireReglages().terrain;
   let ANTISONDE_DOME = lireReglages().dome;
 
-  const ID_JEU = [1, 2, 3, 4, 5, 6, 14, 7, 8, 9, 10, 13, 11, 12];
+  const ID_JEU = ReferentielUnites.idsJeu;
   const NOMS = ["jeune soldate naine", "soldate naine", "naine d'elite", "jeune soldate", "soldate", "concierge",
     "concierge d'elite", "artilleuse", "artilleuse d'elite", "soldate d'elite", "tank", "tank d'elite", "tueuse", "tueuse d'elite"];
   const cle = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘]/g, "'")

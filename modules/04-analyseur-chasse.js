@@ -5,12 +5,8 @@ lancer('ANALYSEUR-CHASSE', function () {
 'use strict';
 if (window.top !== window.self) return;
 
-const UNITS = [
-  ['Jeune Soldate Naine', 8, 3, 2, 300], ['Soldate Naine', 10, 5, 4, 450], ['Naine d’Élite', 13, 7, 6, 570],
-  ['Jeune Soldate', 16, 10, 9, 740], ['Soldate', 20, 15, 14, 1000], ['Concierge', 30, 1, 25, 1410],
-  ['Concierge d’Élite', 40, 1, 35, 1410], ['Artilleuse', 10, 30, 15, 1440], ['Artilleuse d’Élite', 12, 35, 18, 1520],
-  ['Soldate d’Élite', 27, 24, 23, 1450], ['Tank', 35, 55, 1, 1860], ['Tank d’Élite', 50, 80, 1, 1860],
-  ['Tueuse', 50, 50, 50, 2740], ['Tueuse d’Élite', 55, 55, 55, 2740]];
+const R = ReferentielUnites;
+const UNITS = R.noms.map((n, i) => [n, R.stats.VIE[i], R.stats.ATT[i], R.stats.DEF[i], R.temps[i]]);
 
 const key = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘]/g, "'")
   .toLowerCase().trim().split(/\s+/).map(w => w.replace(/s$/, '')).join(' ');

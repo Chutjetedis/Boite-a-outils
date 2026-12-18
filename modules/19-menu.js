@@ -5,7 +5,7 @@ lancer('MENU', function () {
   'use strict';
   if (window.top !== window.self) return;
 
-  const VERSION = '1.20.1';
+  const VERSION = '1.20.2';
   const DATE_VERSION = '';
   const URL_BASE = 'https://raw.githubusercontent.com/Chutjetedis/Boite-a-outils/main/dist/boite-outils.bundle.js';
   const CLE_CACHE_LOADER = 'fz_loader_boite:modules';
